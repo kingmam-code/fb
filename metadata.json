@@ -1,0 +1,6 @@
+{
+  "name": "社群貼文 AI 小幫手",
+  "description": "全方位 AI 社群貼文生成與排程小幫手，支援 Instagram、Facebook、Threads、LinkedIn、X 等多平台，提供文案生成、語氣轉換、Hook 鉤子設計、Hashtag 推薦與社群行事曆規劃。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
